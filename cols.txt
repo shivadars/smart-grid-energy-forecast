@@ -1,0 +1,15 @@
+Timestamp
+Outdoor_Temp
+Humidity
+Wind_Speed
+Solar_Radiation
+Is_Holiday
+Industrial_Zone_Activity
+Residential_Occupancy_Index
+Cloud_Cover
+Electricity_Price
+Grid_Maintenance_Flag
+Day_of_Week
+Month
+Hour_of_Day
+Energy_Demand_MW
